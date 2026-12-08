@@ -1,0 +1,41 @@
+{
+  "name": "hypurrscan-mcp",
+  "version": "0.1.0",
+  "description": "MCP server prototype for the HypurrScan Hyperliquid indexed REST API (holders, TWAPs, token details, address profiles, spot auctions).",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "hypurrscan-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/index.js",
+    "test": "node --test tests/mcp.integration.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "hyperliquid",
+    "hypurrscan",
+    "crypto",
+    "defi"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.3"
+  }
+}
